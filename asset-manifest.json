@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Code264-TextAnalyser/static/css/main.e14a79b7.css",
+    "main.js": "/Code264-TextAnalyser/static/js/main.b08bddae.js",
+    "static/js/453.e9e7ec89.chunk.js": "/Code264-TextAnalyser/static/js/453.e9e7ec89.chunk.js",
+    "index.html": "/Code264-TextAnalyser/index.html",
+    "main.e14a79b7.css.map": "/Code264-TextAnalyser/static/css/main.e14a79b7.css.map",
+    "main.b08bddae.js.map": "/Code264-TextAnalyser/static/js/main.b08bddae.js.map",
+    "453.e9e7ec89.chunk.js.map": "/Code264-TextAnalyser/static/js/453.e9e7ec89.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e14a79b7.css",
+    "static/js/main.b08bddae.js"
+  ]
+}
